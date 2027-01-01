@@ -4,6 +4,8 @@ Trang phân phối công khai và feed cập nhật tự động (`latest.json`)
 
 > Mã nguồn ứng dụng được quản lý riêng (private). Toàn bộ file cài đặt và chữ ký updater tại đây đều được **build tự động bởi GitHub Actions** từ mã nguồn gốc.
 
+![NOVA75 Studio v0.4.0 — Trang chính Bento Dark Mica](screenshots/v040-home-dark.png)
+
 ## Tải xuống
 
 Vào mục **[Releases](https://github.com/teddythinh/nova75-studio-releases/releases/latest)** để tải bản mới nhất (**`v0.4.0`**):
@@ -23,6 +25,23 @@ Vào mục **[Releases](https://github.com/teddythinh/nova75-studio-releases/rel
 - **Lối tắt ứng dụng (`Driver Shortcuts`):** gán phím để mở ứng dụng, mở trang web (`http`/`https`), gõ nhanh tiếng Việt Unicode không ghi đè Clipboard/Win+V, hoặc chuyển hồ sơ.
 - **Sakura Edition trọn vẹn:** hai tông **Sakura Milk / Midnight**, linh vật **Hazel**, cánh hoa rơi, 7 bảng màu phím, 7 GIF màn hình nhỏ, cùng con trỏ chuột Sakura (DPI 1x/2x), âm thanh nhấn SFX và lấp lánh khi bấm.
 - **Siêu nhẹ khi chạy nền:** 1 tiến trình duy nhất, RAM xem trước ~`76 MB` (`71 MB` khi thu xuống khay hệ thống), CPU treo tray ~`0.15%`.
+
+## Giao diện thực tế (`v0.4.0`)
+
+| Studio Original (Sáng · Windows 11 Mica) | Đèn bàn phím (20 hiệu ứng RGB) |
+| :---: | :---: |
+| ![Studio Original Light Mica](screenshots/v040-home-light.png) | ![Đèn bàn phím 20 hiệu ứng](screenshots/v040-lighting-dark.png) |
+
+| Sakura Edition · Sakura Milk | Sakura Edition · Sakura Midnight |
+| :---: | :---: |
+| ![Sakura Milk với linh vật Hazel](screenshots/v040-sakura-milk.png) | ![Sakura Midnight với linh vật Hazel](screenshots/v040-sakura-midnight.png) |
+
+<details>
+<summary>Xem thêm màn hình Lối tắt ứng dụng (Driver Shortcuts)</summary>
+
+![Lối tắt ứng dụng Driver Shortcuts](screenshots/v040-shortcuts-dark.png)
+
+</details>
 
 ## Xác minh SHA-256 (Windows PowerShell)
 
